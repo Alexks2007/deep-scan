@@ -1,0 +1,29 @@
+@"
+# DEEP//SCAN Project Context
+
+## Overview
+DEEP//SCAN is an interactive deep-sea anomaly investigation application built for Kiroween 2026.
+
+## Technology Stack
+- React
+- TypeScript
+- Vite
+- CSS
+- SVG
+
+## Architecture
+- src/App.tsx: Main application
+- src/components/: Interface components
+- src/data.ts: Fictional anomaly data
+- src/styles.css: Application styling
+
+## Design Direction
+A dark submarine investigation workstation featuring an animated sonar display, anomaly inspection, depth monitoring and investigation logs.
+
+## Development Guidelines
+- Maintain the existing visual design.
+- Keep interactions functional.
+- Use reusable React components.
+- Preserve TypeScript compatibility.
+- Ensure the application builds successfully with Vite.
+"@ | Set-Content .kiro\steering\project.md
